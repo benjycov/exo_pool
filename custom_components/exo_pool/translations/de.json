@@ -1,0 +1,26 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Mit Exo Pool verbinden",
+        "description": "Gib deine E-Mail-Adresse und dein Passwort für iAqualink ein",
+        "data": {
+          "email": "E-Mail-Adresse",
+          "password": "Passwort"
+        }
+      },
+      "select_system": {
+        "title": "Poolsystem auswählen",
+        "description": "Wähle das System aus, das du steuern möchtest.",
+        "data": {
+          "system": "System"
+        }
+      }
+    },
+    "error": {
+      "auth_failed": "Anmeldung fehlgeschlagen. Prüfe E-Mail-Adresse und Passwort.",
+      "unknown": "Ein unbekannter Fehler ist aufgetreten.",
+      "no_systems": "Für dieses Konto wurden keine Poolsysteme gefunden."
+    }
+  }
+}
